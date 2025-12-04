@@ -75,7 +75,7 @@ class FlutterMapboxNavigationPlugin : FlutterPlugin, MethodCallHandler,
         var platformViewRegistry: PlatformViewRegistry? = null
         var binaryMessenger: BinaryMessenger? = null
 
-        var viewId = "FlutterMapboxNavigationView"
+        var viewId = "MapboxNavigationFlutterView"
     }
 
     override fun onMethodCall(call: MethodCall, result: Result) {
